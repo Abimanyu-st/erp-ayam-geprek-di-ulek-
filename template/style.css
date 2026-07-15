@@ -1,0 +1,493 @@
+/* ===================================================
+   ERP AYAM GEPREK DI ULEK
+   Dibuat Oleh : Aby Manyu
+   =================================================== */
+
+
+/* ===============================
+   RESET
+================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f4f6f9;
+
+    color:#2d3436;
+
+}
+
+
+/* ===============================
+   LINK
+================================= */
+
+a{
+
+    text-decoration:none;
+
+}
+
+
+/* ===============================
+   LIST
+================================= */
+
+ul{
+
+    list-style:none;
+
+}
+
+
+/* ===============================
+   JUDUL
+================================= */
+
+h1{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+h2{
+
+    font-weight:600;
+
+}
+
+h3{
+
+    font-weight:600;
+
+}
+
+h4{
+
+    font-weight:600;
+
+}
+
+p{
+
+    color:#6b7280;
+
+}
+.page-title{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+/* ===============================
+   GARIS
+================================= */
+
+hr{
+
+    opacity:.15;
+
+}
+/* ===========================
+        SIDEBAR
+=========================== */
+
+.sidebar{
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    width:280px;
+
+    height:100vh;
+
+    background:#1E3A8A;
+
+    display:flex;
+
+    flex-direction:column;
+overflow-y:auto; 
+}
+
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+
+.logo i{
+
+    font-size:40px;
+
+}
+
+
+.logo h2{
+
+    margin-top:10px;
+
+    font-size:45px;
+
+    font-weight:bold;
+
+}
+
+
+.logo p{
+
+    color:#dbeafe;
+
+    font-size:18px;
+
+}
+
+
+.sidebar ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+    flex:1;
+
+}
+
+
+.sidebar li{
+
+    margin:8px 15px;
+
+}
+
+
+.sidebar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    font-size:18px;
+
+}
+
+
+.sidebar a:hover{
+
+    background:#2563EB;
+
+}
+
+
+.sidebar a.active{
+
+    background:white;
+
+    color:#1E3A8A;
+
+    font-weight:bold;
+
+}
+
+
+.logout{
+
+    margin-top:auto;
+
+    padding:20px 15px;
+
+}
+.logout a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+.logout a:hover{
+
+    background:#dc3545;
+
+    color:white;
+
+}
+
+/* ======================================
+        CARD DASHBOARD
+====================================== */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+}
+
+.card-body{
+
+    padding:22px;
+
+}
+
+.card h5{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+.card h2{
+
+    font-size:42px;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+/* ======================================
+            TABLE
+====================================== */
+
+.table{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    background:white;
+
+}
+
+.table thead{
+
+    background:#1E3A8A;
+
+    color:white;
+
+}
+
+.table th{
+
+    padding:18px;
+
+    border:none;
+
+}
+
+.table td{
+
+    padding:16px;
+
+    vertical-align:middle;
+
+}
+
+.table tbody tr:hover{
+
+    background:#EEF4FF;
+
+}
+/* ==========================
+   BUTTON
+========================== */
+
+.btn{
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* Tombol Simpan */
+
+.btn-success{
+
+    width:170px;
+
+    height:45px;
+
+}
+
+/* Tombol Kembali */
+
+.btn-secondary{
+
+    width:170px;
+
+    height:45px;
+
+    margin-left:10px;
+
+}
+/* ==========================
+        FORM CRUD
+========================== */
+
+.form-card{
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    margin-bottom:30px;
+}
+
+.form-card label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+.form-control,
+
+.form-select{
+
+    height:48px;
+
+    border-radius:10px;
+
+}
+
+textarea.form-control{
+
+    height:120px;
+
+}
+/* ==============================
+        USER PANEL
+================================= */
+
+.user-panel{
+
+    margin:20px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:15px;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+.avatar{
+
+    font-size:55px;
+
+    margin-bottom:10px;
+
+}
+
+.user-info h5{
+
+    color:white;
+
+    margin-bottom:5px;
+
+}
+
+.user-info small{
+
+    color:#dbeafe;
+
+}
+
+.logo-icon{
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+.logo span{
+
+    color:#dbeafe;
+
+}
+.content{
+
+    margin-left:280px;
+
+    padding:35px;
+
+    min-height:100vh;
+
+}
